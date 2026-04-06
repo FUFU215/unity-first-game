@@ -1,0 +1,21 @@
+【Unity学习进度】
+
+当前阶段：
+已完成：基础移动（Update + Translate + deltaTime）
+
+已掌握：
+- Update / FixedUpdate 区别
+- Time.deltaTime
+- Vector2 / Vector3
+- transform / Translate
+- MonoBehaviour
+- API 概念
+
+当前问题：
+（可以写你卡住的点）
+
+下一步：
+学习 碰撞 / Rigidbody / 输入控制
+
+当前项目：
+无（准备开始：躲避游戏）
